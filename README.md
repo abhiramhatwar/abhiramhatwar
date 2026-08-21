@@ -1,83 +1,207 @@
 <h1 align="center">Hi 👋, I'm Abhiram Hatwar</h1>
-<h3 align="center">MERN Stack Developer |
-Trellix | Ex-Infineon | Passionate about Deep Learning and Cybersecurity</h3>
+
+<h3 align="center">
+Software Engineer |
+Trellix | Ex-Infineon |
+Automation • Cloud • AI
+</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=abhiramhatwar&label=Profile%20views&color=0e75b6&style=flat" alt="abhiramhatwar" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=abhiramhatwar" alt="abhiramhatwar" />
-  </a>
+---
+
+## 👨‍💻 About Me
+
+🔹 Software  Engineer at **Trellix**
+
+🔹 Experienced in **UI, API, and Performance Testing** for enterprise cloud security platforms
+
+🔹 Working with **Playwright, Selenium, Robot Framework, PyTest, Python, Jenkins, and Locust**
+
+🔹 Building scalable **CI/CD automation** using Jenkins, Docker, Kubernetes, and AWS
+
+🔹 Experienced in **performance engineering, observability, and distributed test execution**
+
+🔹 Exploring **AI-assisted testing, RAG-based debugging, MCP, and intelligent automation**
+
+🔹 Previously worked at **Infineon Technologies** as a Bluetooth Developer Intern
+
+📫 Reach me at: **[abhiramhatwar2003@gmail.com](mailto:abhiramhatwar2003@gmail.com)**
+
+---
+
+## 🧪 What I Work On
+
+* UI automation using **Playwright, Selenium, and Robot Framework**
+* REST API automation and testing
+* Performance testing using **Locust**
+* CI/CD pipeline development with **Jenkins**
+* Distributed test execution using **Docker and Kubernetes**
+* Cloud testing and deployment validation using **AWS**
+* Observability using **Grafana, Prometheus, Elasticsearch, and OpenSearch**
+* AI-assisted test automation and failure analysis
+* RAG-based debugging and intelligent test analysis
+
+---
+
+## 🛠️ Languages and Tools
+
+### Automation & Testing
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg" alt="selenium" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" alt="pytest" width="40" height="40"/>
 </p>
 
----
+### Programming
 
-🔐 I’m currently working as a **Software Engineer**  
-🔭 Recently completed an internship at **Infineon Technologies as a Bluetooth Developer**  
-🧠 Passionate about **Computer Vision, Embedded Systems, and System Design**  
-💬 Ask me about **JavaScript, React, BLE Protocols, or Transformers in Deep Learning**  
-📫 Reach me at: **abhiramhatwar2003@gmail.com**
-
----
-
-<h3 align="left">🌐 Connect with me:</h3>
 <p align="left">
-  <a href="https://linkedin.com/in/abhiram-hatwar" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhiram-hatwar" height="30" width="40" />
-  </a>
-  <a href="https://instagram.com/abhiram._.03" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abhiram._.03" height="30" width="40" />
-  </a>
-</p>
-
----
-
-<h3 align="left">🛠️ Languages and Tools:</h3>
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" alt="go" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
+</p>
+
+### API & Performance
+
+<p align="left">
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/gilbarbara/logos/master/logos/grafana.svg" alt="grafana" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/gilbarbara/logos/master/logos/prometheus.svg" alt="prometheus" width="40" height="40"/>
+</p>
+
+### DevOps & Cloud
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="jenkins" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original-wordmark.svg" alt="kubernetes" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="50" height="50"/>
+</p>
+
+### Databases & Observability
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/elasticsearch/elasticsearch-original.svg" alt="elasticsearch" width="40" height="40"/>
 </p>
 
 ---
 
-<h3 align="left">🚀 Projects:</h3>
+## 🤖 AI & Modern Engineering
 
-- 🧠 **Micro Facial Expression Detection using Hierarchical Transformer**  
-  Deep Learning + Computer Vision — Python, PyTorch, OpenCV  
-  > Real-time subtle emotion detection optimized for edge devices.
-
-- 🤟 **SIGNLEARN - Sign Language Learning**  
-  ML + Web Development — React.js, Firebase, Mediapipe  
-  > Real-time sign language translation with 100K image dataset.
-
-- 💬 **Real-Time Chat Application**  
-  MERN Stack — Socket.IO  
-  > Scalable chat platform with MongoDB, React, and Express.
-
-- 🚗 **Car Rental Website**  
-  Web Development — PHP, MySQL  
-  > Simple platform for car rental booking and management.
+* **Claude Code**
+* **Cursor AI**
+* **Model Context Protocol (MCP)**
+* **Retrieval-Augmented Generation (RAG)**
+* AI-Assisted Testing
+* Intelligent Debugging
+* Prompt Engineering
+* AI-driven failure analysis
+* Intelligent test selection
 
 ---
 
-<h3 align="left">📊 GitHub Stats:</h3>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=abhiramhatwar&show_icons=true&locale=en&layout=compact" alt="abhiramhatwar" /></p>
+## 🚀 Featured Project
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=abhiramhatwar&show_icons=true&locale=en" alt="abhiramhatwar" /></p>
+### 🔍 Flaky Test Analyzer
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=abhiramhatwar&" alt="abhiramhatwar" /></p>
+<a href="https://github.com/abhiramhatwar/flaky-analyzer">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=abhiramhatwar&repo=flaky-analyzer&theme=default" alt="Flaky Test Analyzer" />
+</a>
+
+AI-powered test failure analysis platform designed to improve CI/CD reliability and reduce manual debugging effort.
+
+**Key capabilities:**
+
+* JUnit test report ingestion
+* Flaky test detection and scoring
+* Historical failure analysis
+* RAG-based failure retrieval
+* Vector search for similar failures
+* Root-cause analysis
+* Failure clustering
+* Suite health analysis
+* Quarantine recommendations
+* Prometheus metrics
+* Jenkins integration
+* GitHub Actions integration
+
+**Tech Stack:** Python, FastAPI, PostgreSQL, Elasticsearch, RAG, Gemini, Playwright, pytest, Jenkins, Docker
+
+---
+
+## 💼 Experience
+
+### Trellix
+
+**Software  Engineer**
+
+Working across:
+
+* ETP Cloud
+* IVX Cloud
+* Wise AI Security platform
+
+**Focus:** Automation • Performance Engineering • CI/CD • Cloud Testing • Observability • AI-Assisted Engineering
+
+### Infineon Technologies
+
+**Bluetooth Developer Intern**
+
+Worked on:
+
+* BLE communication modules
+* C and Python
+* Zephyr RTOS
+* AIROC Stack
+* Cryptographic communication workflows
+* Google Fast Pair
+* Apple Find My
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=abhiramhatwar"
+    alt="Abhiram's GitHub Streak"
+  />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+
+<a href="https://www.linkedin.com/in/abhiram-hatwar/" target="_blank">
+  <img
+    src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
+    alt="LinkedIn"
+    height="30"
+    width="40"
+  />
+</a>
+
+<a href="https://github.com/abhiramhatwar" target="_blank">
+  <img
+    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg"
+    alt="GitHub"
+    height="30"
+    width="40"
+  />
+</a>
+
+
+</p>
