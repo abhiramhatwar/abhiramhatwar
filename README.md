@@ -1,9 +1,9 @@
-<h1 align="center">Hi 👋, I'm Abhiram Hatwar</h1>
+# Hi 👋, I'm Abhiram Hatwar
 
 <h3 align="center">
-Software Engineer |
-Trellix | Ex-Infineon |
-Automation • Cloud • AI
+Software Engineer | Sandvine | Ex-Trellix
+<br/>
+Cloud • Distributed Systems • Infrastructure • AI
 </h3>
 
 <p align="center">
@@ -14,77 +14,87 @@ Automation • Cloud • AI
 
 ## 👨‍💻 About Me
 
-🔹 Software  Engineer at **Trellix**
+🔹 Software Engineer at **Sandvine (AppLogic Networks)**
 
-🔹 Experienced in **UI, API, and Performance Testing** for enterprise cloud security platforms
+🔹 Previously worked at **Trellix (McAfee)** on enterprise cloud security platforms
 
-🔹 Working with **Playwright, Selenium, Robot Framework, PyTest, Python, Jenkins, and Locust**
+🔹 Experience across cloud infrastructure, distributed systems, automation, and platform engineering
 
-🔹 Building scalable **CI/CD automation** using Jenkins, Docker, Kubernetes, and AWS
+🔹 Working with **Kubernetes, OpenShift, OpenStack, K3s, AWS, and Nutanix**
 
-🔹 Experienced in **performance engineering, observability, and distributed test execution**
+🔹 Interested in high-performance networking, DPDK, SR-IOV, Multus, and hugepages
 
-🔹 Exploring **AI-assisted testing, RAG-based debugging, MCP, and intelligent automation**
+🔹 Experienced in Go, Python, infrastructure automation, CI/CD, and cloud-native technologies
 
-🔹 Previously worked at **Infineon Technologies** as a Bluetooth Developer Intern
+🔹 Exploring **AI agents, Claude Code, MCP, RAG, and AI-assisted engineering**
+
+🔹 Passionate about scalable infrastructure, system architecture, and performance optimization
 
 📫 Reach me at: **[abhiramhatwar2003@gmail.com](mailto:abhiramhatwar2003@gmail.com)**
 
 ---
 
-## 🧪 What I Work On
+## ⚙️ What I Work On
 
-* UI automation using **Playwright, Selenium, and Robot Framework**
-* REST API automation and testing
-* Performance testing using **Locust**
-* CI/CD pipeline development with **Jenkins**
-* Distributed test execution using **Docker and Kubernetes**
-* Cloud testing and deployment validation using **AWS**
-* Observability using **Grafana, Prometheus, Elasticsearch, and OpenSearch**
-* AI-assisted test automation and failure analysis
-* RAG-based debugging and intelligent test analysis
+- Private and public cloud infrastructure
+- Kubernetes and container orchestration
+- OpenShift, OpenStack, and K3s environments
+- Infrastructure automation and deployment workflows
+- PostgreSQL upgrades, migrations, and database operations
+- High-performance networking using DPDK
+- Network virtualization using Multus and SR-IOV
+- Hugepages and resource optimization
+- Helm charts and Kubernetes YAML configurations
+- Cloud infrastructure using AWS and Nutanix
+- Network traffic generation and performance analysis using TRex
+- Backend development and automation using Go and Python
+- AI-assisted infrastructure engineering and automation
 
 ---
 
-## 🛠️ Languages and Tools
+## 🛠️ Languages and Technologies
 
-### Automation & Testing
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg" alt="selenium" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" alt="pytest" width="40" height="40"/>
-</p>
-
-### Programming
+### Programming Languages
 
 <p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" alt="go" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" alt="go" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
 </p>
 
-### API & Performance
+### Cloud & Containerization
 
 <p align="left">
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/gilbarbara/logos/master/logos/grafana.svg" alt="grafana" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/gilbarbara/logos/master/logos/prometheus.svg" alt="prometheus" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original-wordmark.svg" alt="kubernetes" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="50" height="50"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
 </p>
 
-### DevOps & Cloud
+**Also:** OpenShift, OpenStack, K3s, Nutanix, Helm, AWS, Minikube
+
+### Networking & Infrastructure
+
+- DPDK
+- Multus CNI
+- SR-IOV
+- Hugepages
+- TRex
+- Network Virtualization
+- Cloud Infrastructure
+- Infrastructure Automation
+
+### DevOps & Automation
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="jenkins" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original-wordmark.svg" alt="kubernetes" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="50" height="50"/>
 </p>
+
+**Also:** Helm, YAML, Jenkins, GitLab CI/CD, Shell Scripting, Docker
 
 ### Databases & Observability
 
@@ -92,81 +102,69 @@ Automation • Cloud • AI
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/elasticsearch/elasticsearch-original.svg" alt="elasticsearch" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/gilbarbara/logos/master/logos/grafana.svg" alt="grafana" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/gilbarbara/logos/master/logos/prometheus.svg" alt="prometheus" width="40" height="40"/>
 </p>
+
+**Also:** PostgreSQL, Redis, Grafana, Prometheus, Elasticsearch, OpenSearch, DynamoDB
 
 ---
 
 ## 🤖 AI & Modern Engineering
 
-* **Claude Code**
-* **Cursor AI**
-* **Model Context Protocol (MCP)**
-* **Retrieval-Augmented Generation (RAG)**
-* AI-Assisted Testing
-* Intelligent Debugging
-* Prompt Engineering
-* AI-driven failure analysis
-* Intelligent test selection
+- Claude Code
+- Cursor AI
+- AI Agents
+- Model Context Protocol (MCP)
+- Retrieval-Augmented Generation (RAG)
+- AI-assisted development
+- Agentic Workflows
+- Intelligent Automation
+- Prompt Engineering
+- AI-powered Infrastructure Management
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Areas of Interest
 
-### 🔍 Flaky Test Analyzer
-
-<a href="https://github.com/abhiramhatwar/flaky-analyzer">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=abhiramhatwar&repo=flaky-analyzer&theme=default" alt="Flaky Test Analyzer" />
-</a>
-
-AI-powered test failure analysis platform designed to improve CI/CD reliability and reduce manual debugging effort.
-
-**Key capabilities:**
-
-* JUnit test report ingestion
-* Flaky test detection and scoring
-* Historical failure analysis
-* RAG-based failure retrieval
-* Vector search for similar failures
-* Root-cause analysis
-* Failure clustering
-* Suite health analysis
-* Quarantine recommendations
-* Prometheus metrics
-* Jenkins integration
-* GitHub Actions integration
-
-**Tech Stack:** Python, FastAPI, PostgreSQL, Elasticsearch, RAG, Gemini, Playwright, pytest, Jenkins, Docker
+- Distributed Systems
+- Cloud-Native Architecture
+- Kubernetes Internals
+- High-Performance Computing
+- Network Function Virtualization
+- Platform Engineering
+- Infrastructure as Code
+- Backend Engineering
+- AI-powered Developer Tools
+- Cloud Infrastructure Automation
 
 ---
 
 ## 💼 Experience
 
-### Trellix
+### Sandvine (AppLogic Networks)
 
-**Software  Engineer**
+**Software Engineer | Current**
 
-Working across:
+Working across cloud infrastructure, platform engineering, and distributed systems.
 
-* ETP Cloud
-* IVX Cloud
-* Wise AI Security platform
+**Technology Focus:**
 
-**Focus:** Automation • Performance Engineering • CI/CD • Cloud Testing • Observability • AI-Assisted Engineering
+Kubernetes • OpenShift • OpenStack • K3s • AWS • PostgreSQL • DPDK • Multus • SR-IOV • Helm • Nutanix • TRex • AI Agents
 
-### Infineon Technologies
+### Trellix (McAfee)
 
-**Bluetooth Developer Intern**
+**Software Engineer | Previous**
 
-Worked on:
+Worked across enterprise cloud security products:
 
-* BLE communication modules
-* C and Python
-* Zephyr RTOS
-* AIROC Stack
-* Cryptographic communication workflows
-* Google Fast Pair
-* Apple Find My
+- **ETP Cloud:** Cloud security automation and performance engineering.
+- **IVX Cloud:** Cloud-based file and URL analysis platform, automation, and CI/CD workflows.
+- **Wise:** AI-powered security platform.
+
+**Technology Focus:**
+
+Go • Python • Robot Framework • Jenkins • Docker • AWS • DynamoDB • Locust • Grafana • Prometheus
 
 ---
 
@@ -202,6 +200,5 @@ Worked on:
     width="40"
   />
 </a>
-
 
 </p>
